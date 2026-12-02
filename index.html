@@ -79,6 +79,10 @@ a{color:inherit}
 .statement h2{margin:0;font-family:var(--kr-serif);font-weight:300;font-size:clamp(26px,3.3vw,52px);line-height:1.38;letter-spacing:-.02em}
 .statement h2 .w{display:inline-block;opacity:.12;transition:opacity .6s ease}
 .statement h2 .w.on{opacity:1}
+.statement .st-key{display:block;margin:0 0 .28em;font-weight:400;font-size:clamp(72px,10vw,168px);line-height:1;letter-spacing:-.04em}
+.statement .st-main{font-weight:400}
+.statement .st-sub{display:block;margin-top:.7em;font-size:.62em;line-height:1.7;color:var(--ink-2)}
+.statement .st-sub .w.on{opacity:.85}
 
 /* 전시실 */
 .gallery{position:relative;height:780vh;background:var(--wall-2)}
@@ -240,6 +244,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .mark .ch,.hero-frame img{transform:none}.hero-frame,.hero-frame img.incoming{clip-path:none}.fade,.reveal{opacity:1;transform:none}
   .statement h2 .w{opacity:1}
+  .statement .st-sub .w{opacity:.85}
 }
 </style>
 </head>
@@ -278,7 +283,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
 
 <section class="statement" aria-labelledby="st">
   <span class="label">01 — 작업</span>
-  <h2 id="st" data-words>푸른 정원, 안개 속 덤불, 늦여름의 복숭아. 오래 바라본 풍경이 캔버스 위에서 천천히 빛을 얻습니다.</h2>
+  <h2 id="st"><span class="st-key">나</span><span class="st-main" data-words>새벽의 푸른 정원, 안개 낀 미로, 한여름의 복숭아…</span> <span class="st-sub" data-words>마음속 풍경이 캔버스 위에서 천천히 빛을 얻습니다.</span></h2>
 </section>
 
 <section class="gallery" id="gallery" aria-labelledby="gt">
@@ -288,7 +293,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
       <p>작품을 누르면 크게 볼 수 있어요<br><span class="italic">scroll to walk</span></p>
     </div>
     <div class="track" id="track"></div>
-    <div class="gallery-foot label"><span id="count">첫 번째 연작</span><span class="bar"><i id="barFill"></i></span><span>Gallery</span></div>
+    <div class="gallery-foot label"><span id="count">정원 시리즈</span><span class="bar"><i id="barFill"></i></span><span>Gallery</span></div>
   </div>
 </section>
 

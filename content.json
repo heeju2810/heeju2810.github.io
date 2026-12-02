@@ -4,7 +4,7 @@
   },
   "series": [
     {
-      "name": "첫 번째 연작",
+      "name": "정원 시리즈",
       "works": [
         {
           "title": "밤의 황무지",
@@ -25,12 +25,7 @@
           "hero": true,
           "en": "White blooms in\na blue garden.",
           "kr": "푸른 정원, 흰 꽃 사이로 번지는 주황빛"
-        }
-      ]
-    },
-    {
-      "name": "두 번째 연작",
-      "works": [
+        },
         {
           "title": "정원으로 가는 길_1",
           "image": "img/leaves.jpg",
@@ -64,7 +59,7 @@
       ]
     },
     {
-      "name": "세 번째 연작",
+      "name": "여름 시리즈",
       "works": [
         {
           "title": "여름_복숭아",
@@ -89,7 +84,7 @@
       ]
     },
     {
-      "name": "네 번째 연작",
+      "name": "발레 시리즈",
       "works": [
         {
           "title": "Ballet 1",
@@ -186,7 +181,7 @@
       "kr": ""
     },
     {
-      "title": "Le matin où je ne veux rien faire",
+      "title": "하루_아침",
       "image": "draw/matin.jpg",
       "alt": "창가 안락의자에 기대어 앉아 발을 올린 여성과 프랑스어 손글씨가 있는 푸른 그림",
       "medium": "",
@@ -196,7 +191,7 @@
       "kr": ""
     },
     {
-      "title": "Pendant la journée avec du café",
+      "title": "하루_낮",
       "image": "draw/cafe.jpg",
       "alt": "아이스커피 두 잔과 쌓인 컵, 뚜껑, 물감 튜브를 그린 드로잉과 프랑스어 손글씨",
       "medium": "",
@@ -206,7 +201,7 @@
       "kr": ""
     },
     {
-      "title": "밤의 창가 꽃",
+      "title": "하루_잠 못 드는 밤",
       "image": "draw/fleurs.jpg",
       "alt": "짙은 남보라 배경에 창문 두 개와 여러 색의 꽃이 가득 핀 그림",
       "medium": "",
