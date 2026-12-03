@@ -1,10 +1,10 @@
 {
   "contact": {
-    "email": "heeju1028@naver.com"
+    "email": "heeju2810@gmail.com"
   },
   "series": [
     {
-      "name": "정원 시리즈",
+      "name": "Garden",
       "works": [
         {
           "title": "밤의 황무지",
@@ -13,8 +13,8 @@
           "medium": "Mixed media on canvas, 2024",
           "size": "117 × 91 cm",
           "hero": true,
-          "en": "The field, after the light\nhas gone.",
-          "kr": "빛이 사라진 뒤에도 남은 들판의 푸른 기척"
+          "en": "Is it sea or wasteland?\nA wasteland at night.",
+          "kr": "바다인지 황무지인지 모를 밤의 황무지"
         },
         {
           "title": "비밀의 화원",
@@ -23,8 +23,8 @@
           "medium": "Mixed media on canvas, 2024",
           "size": "117 × 91 cm",
           "hero": true,
-          "en": "White blooms in\na blue garden.",
-          "kr": "푸른 정원, 흰 꽃 사이로 번지는 주황빛"
+          "en": "Morning light falling\non my secret garden.",
+          "kr": "아침 햇살이 드리우는 나의 비밀의 정원"
         },
         {
           "title": "정원으로 가는 길_1",
@@ -33,8 +33,9 @@
           "medium": "Oil pastel on canvas, 2026",
           "size": "116.7 × 91.0 cm",
           "hero": true,
-          "en": "Leaves leaning\ninto the mist.",
-          "kr": "안개 낀 풀밭 위로 드리운 잎"
+          "en": "Through the misty maze,\non the way to the garden.",
+          "kr": "안개 낀 미로 정원을 지나 정원으로 가는 길",
+          "group": "garden-path"
         },
         {
           "title": "정원으로 가는 길_2",
@@ -43,8 +44,9 @@
           "medium": "Oil pastel on canvas, 2026",
           "size": "116.7 × 91.0 cm",
           "hero": true,
-          "en": "A bright path\nbetween the hedges.",
-          "kr": "청록빛 덤불 사이로 열린 밝은 길"
+          "en": "Through the misty maze,\non the way to the garden.",
+          "kr": "안개 낀 미로 정원을 지나 정원으로 가는 길",
+          "group": "garden-path"
         },
         {
           "title": "정원으로 가는 길_3",
@@ -53,13 +55,14 @@
           "medium": "Oil pastel on canvas, 2026",
           "size": "116.7 × 91.0 cm",
           "hero": true,
-          "en": "The path opens\ninto the light.",
-          "kr": "덤불 사이로 길게 열린 밝은 길"
+          "en": "Through the misty maze,\non the way to the garden.",
+          "kr": "안개 낀 미로 정원을 지나 정원으로 가는 길",
+          "group": "garden-path"
         }
       ]
     },
     {
-      "name": "여름 시리즈",
+      "name": "Summer",
       "works": [
         {
           "title": "여름_복숭아",
@@ -68,8 +71,8 @@
           "medium": "Oil pastel on canvas, 2025",
           "size": "60.6 × 50.5 cm",
           "hero": true,
-          "en": "Late summer,\nheavy on the branch.",
-          "kr": "짙은 잎 사이에 무르익은 복숭아"
+          "en": "Midsummer light\non ripe peaches.",
+          "kr": "한여름 햇살 아래 무르익은 복숭아"
         },
         {
           "title": "여름_능소화",
@@ -78,13 +81,13 @@
           "medium": "Oil pastel on canvas, 2025",
           "size": "60.6 × 50.5 cm",
           "hero": true,
-          "en": "Trumpet vines\nagainst the dark.",
-          "kr": "어두운 잎 사이로 피어난 능소화"
+          "en": "Trumpet vines climbing\nthe summer-night wall.",
+          "kr": "여름 밤 담벼락을 타고 피어난 능소화"
         }
       ]
     },
     {
-      "name": "발레 시리즈",
+      "name": "Ballet",
       "works": [
         {
           "title": "Ballet 1",
@@ -107,7 +110,7 @@
           "kr": "붉은 버섯 숲에서 춤추는 두 친구"
         },
         {
-          "title": "Dancing in the Moonlight",
+          "title": "Ballet 3 _ Dancing in the Moonlight",
           "image": "img/ballet3.jpg",
           "alt": "커다란 보름달과 웃는 별들 사이에서 발레를 추는 검은 말과 흰 양",
           "medium": "",
@@ -207,87 +210,87 @@
       "medium": "",
       "size": "",
       "hero": true,
-      "en": "Flowers blooming\nby the night window.",
-      "kr": "어두운 창가를 가득 메운 꽃"
+      "en": "Many thoughts bloom\nlike flowers at night.",
+      "kr": "많은 생각이 꽃처럼 피어나는 밤"
     }
   ],
   "cv": {
     "education": [
       {
-        "year": "2007.03 – 2010.02",
-        "text": "인천예술고등학교 디자인과 졸업"
+        "year": "2010",
+        "text": "인천예술고등학교\n디자인과 졸업"
       },
       {
-        "year": "2012.09 – 2013.06",
-        "text": "Ecole des Beaux-arts de Rennes 미술과 중퇴"
+        "year": "2012 – 2013",
+        "text": "École des Beaux-Arts de Rennes\n미술과 수학"
       },
       {
-        "year": "2014.03 – 2015.12",
-        "text": "대한상공회의소 국가평생진흥원 가구디자인과 전문학사 졸업"
+        "year": "2015",
+        "text": "가구디자인 전문학사 학위 취득\n대한상공회의소 국가평생교육진흥원 가구디자인과 수료"
       },
       {
-        "year": "2020.03 – 2022.02",
-        "text": "방송통신대학교 프랑스언어문화학과 학사 졸업"
+        "year": "2022",
+        "text": "한국방송통신대학교\n프랑스언어문화학과 학사 학위 취득"
       },
       {
-        "year": "2022.03 – 2024.02",
-        "text": "세종사이버대학교 상담심리학과 · 예술치료학과(복수전공) 학사 졸업"
+        "year": "2024",
+        "text": "세종사이버대학교\n상담심리학과 · 예술치료학과 복수전공 학사 학위 취득"
       }
     ],
     "experience": [
       {
-        "year": "2017.05 – 2019.05",
+        "year": "2017 – 2019",
         "text": "생각나무미술학원 전임강사"
       },
       {
         "year": "2019.08 – 2019.10",
-        "text": "청라 필아트미술학원 파트강사"
+        "text": "청라 필아트미술학원 미술강사\n파트타임"
       },
       {
-        "year": "2020.09 –",
+        "year": "2020 –",
         "text": "청라 숲 미술학원 전임강사"
       },
       {
-        "year": "2021.01 –",
-        "text": "KAT평생교육협회 (미술분과) 연구의원"
+        "year": "2021 –",
+        "text": "KAT평생교육협회\n미술분과 연구위원"
       },
       {
-        "year": "2023.11 –",
-        "text": "KAT평생교육협회 (디지털드로잉) 전임강사"
+        "year": "2023 –",
+        "text": "KAT평생교육협회\n디지털드로잉 전임강사"
       },
       {
         "year": "2023.10",
-        "text": "MBN 웰니스페스타 컬러링아트테라피 강사"
+        "text": "MBN 웰니스페스타\n컬러링 아트테라피 강사"
       },
       {
         "year": "2024.10 – 2024.11",
-        "text": "인천광역시 서구 문화원 2024 서구기록사업 〈동네친구 : ‘서’적인 매거진〉 보조강사"
+        "text": "인천광역시 서구문화원\n2024 서구기록사업 〈동네친구 : ‘서’적인 매거진〉 보조강사"
       }
     ],
     "exhibitions": [
       {
         "year": "2023.12",
-        "text": "경기도미술교육협의회 우수지도자 단체 전시 — 과천청사 거리미술관"
+        "text": "경기도미술교육협의회 우수지도자 단체전\n과천청사 거리미술관"
       },
       {
         "year": "2024.04",
-        "text": "경기도미술교육협의회 우수지도자 단체 전시 — 과천시민회관 갤러리 아라미술관"
+        "text": "경기도미술교육협의회 우수지도자 단체전\n과천시민회관 갤러리 아라미술관"
       },
       {
         "year": "2024.09",
-        "text": "경기도미술교육협의회 우수지도자 단체 전시 — 과천청사 거리미술관"
+        "text": "경기도미술교육협의회 우수지도자 단체전\n과천청사 거리미술관"
       },
       {
         "year": "2025.09",
-        "text": "경기도미술교육협의회 우수지도자 단체 전시 — 과천청사 거리미술관"
+        "text": "경기도미술교육협의회 우수지도자 단체전\n과천청사 거리미술관"
       },
       {
         "year": "2026.03",
-        "text": "제2회 미래꿈기획 초대작가 6인전 — 송도 G타워 G갤러리"
+        "text": "제2회 미래꿈기획 초대작가 6인전\n송도 G타워 G갤러리"
       },
       {
         "year": "2026.09",
-        "text": "경기도미술교육협의회 우수지도자 단체 전시 — 과천청사 거리미술관"
+        "text": "경기도미술교육협의회 우수지도자 단체전\n과천청사 거리미술관"
       }
     ],
     "awards": [

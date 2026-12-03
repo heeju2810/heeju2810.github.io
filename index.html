@@ -75,7 +75,22 @@ a{color:inherit}
 @keyframes drip{60%{transform:translateY(0)}100%{transform:translateY(100%)}}
 
 /* 소개 문장 */
-.statement{padding:clamp(120px,20vh,220px) var(--pad);display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:40px;border-top:1px solid var(--line)}
+.statement{border-top:1px solid var(--line)}
+.st-inner{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:40px;padding:clamp(120px,20vh,220px) var(--pad)}
+.js-pin .statement{height:calc(100svh + var(--S,0px))}
+.js-pin .st-pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.js-pin .st-inner{padding-bottom:0;will-change:transform}
+.js-pin .st-body{overflow:hidden}
+.js-pin .st-col{position:relative}
+.js-pin .st-win{overflow:hidden}
+.js-pin.wide .st-win{position:absolute;top:0}
+.js-pin.wide .st-body{max-width:none}
+.js-pin.wide .st-body-in{padding-top:0}
+.js-pin.wide .st-col h2{max-width:none}
+.statement .st-h2c .st-key{visibility:hidden}
+.statement .st-h2c .w{opacity:1;transition:none}
+.statement .st-h2c .st-sub .w{opacity:.85}
+
 .statement h2{margin:0;font-family:var(--kr-serif);font-weight:300;font-size:clamp(26px,3.3vw,52px);line-height:1.38;letter-spacing:-.02em}
 .statement h2 .w{display:inline-block;opacity:.12;transition:opacity .6s ease}
 .statement h2 .w.on{opacity:1}
@@ -83,6 +98,11 @@ a{color:inherit}
 .statement .st-main{font-weight:400}
 .statement .st-sub{display:block;margin-top:.7em;font-size:.62em;line-height:1.7;color:var(--ink-2)}
 .statement .st-sub .w.on{opacity:.85}
+.statement .st-body{max-width:40em}
+.statement .st-body-in{padding-top:clamp(56px,10vh,110px)}
+.statement .st-body p{margin:0 0 1.5em;font-size:clamp(15px,1.15vw,17px);line-height:2;letter-spacing:-.005em;color:var(--ink-2);word-break:keep-all}
+.statement .st-body p:last-child{margin-bottom:0}
+.statement .st-body p.st-lead{font-family:var(--kr-serif);font-size:clamp(19px,1.7vw,26px);line-height:1.6;color:var(--ink);margin-bottom:1.6em}
 
 /* 전시실 */
 .gallery{position:relative;height:780vh;background:var(--wall-2)}
@@ -103,6 +123,13 @@ a{color:inherit}
 .series-card{flex:none;width:clamp(220px,20vw,300px);align-self:center;margin-top:8vh;padding-left:28px;border-left:1px solid var(--ink)}
 .series-card h3{margin:10px 0 14px;font-family:var(--kr-serif);font-weight:300;font-size:clamp(30px,3vw,48px);line-height:1.1;letter-spacing:-.03em}
 .series-card p{margin:0;font-family:var(--kr-serif);color:var(--ink-2);font-size:15px;line-height:1.8}
+.series-card .ser{letter-spacing:.38em;text-transform:uppercase}
+.series-card p .sgap{display:block;height:.9em}
+.trip{display:flex;gap:clamp(8px,1vw,16px);transition:transform .9s var(--ease)}
+.trip:hover{transform:translateY(-6px)}
+.trip img{display:block}
+.piece .trip button:hover img{transform:none}
+.piece.after-gap{margin-left:clamp(40px,6vw,110px)}
 .plaque{width:auto;min-width:110px;padding:12px 14px;background:#FBFAF7;border:1px solid var(--line);font-size:12px;line-height:1.55;color:var(--ink-2)}
 .plaque b{display:block;font-family:var(--kr-serif);font-weight:500;font-size:14.5px;color:var(--ink);margin:0}
 .plaque span{display:block;white-space:nowrap}
@@ -191,6 +218,7 @@ body.cv-on .top{background:rgba(243,240,234,.94);-webkit-backdrop-filter:blur(10
 .works img{width:72px;height:54px;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.12)}
 .works b{font-family:var(--kr-serif);font-weight:500;font-size:15px}
 .cv-row span{white-space:nowrap}
+.cv-row .sub{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--ink-2)}
 @media (max-width:600px){.cv-row{grid-template-columns:1fr;gap:2px}}
 .works i{font-style:normal;font-size:12.5px;color:var(--ink-2);text-align:right}
 @media (max-width:820px){.cv{grid-template-columns:1fr;gap:28px}.works button{grid-template-columns:56px minmax(0,1fr);gap:14px}.works .n{display:none}.works img{width:56px;height:44px}.works i{grid-column:2;text-align:left;margin-top:-10px}}
@@ -227,7 +255,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
   .hero-art figcaption{bottom:20px}
   .hero-note{margin-left:0;margin-top:30px}
   .hero-foot{display:none}
-  .statement{grid-template-columns:1fr;gap:20px}
+  .st-inner{grid-template-columns:1fr;gap:20px}
   .gallery{height:auto}
   .gallery-stick{position:relative;height:auto;padding:110px var(--pad) 60px}
   .gallery-head{position:static;margin-bottom:40px;display:block}
@@ -236,6 +264,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
   .piece{flex-direction:column;align-items:flex-start;margin:0}
   .series-card{width:auto;margin:30px 0 0}
   .piece img{height:auto;width:100%}
+  .trip{width:100%;gap:4px}.trip button{flex:1 1 0;min-width:0}.piece.after-gap{margin-left:0}
   .gallery-foot{display:none}
   .book-title{top:76px}
 }
@@ -246,6 +275,11 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
   .statement h2 .w{opacity:1}
   .statement .st-sub .w{opacity:.85}
 }
+
+/* 복제 방지(가벼운 장치): 그림 끌어서 저장, 글자 드래그 막기. 이메일 주소만 복사 가능 */
+img{-webkit-user-drag:none;-webkit-touch-callout:none}
+body{-webkit-user-select:none;user-select:none}
+.contact .mail{-webkit-user-select:text;user-select:text}
 </style>
 </head>
 <body>
@@ -282,8 +316,22 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
 </section>
 
 <section class="statement" aria-labelledby="st">
-  <span class="label">01 — 작업</span>
-  <h2 id="st"><span class="st-key">나</span><span class="st-main" data-words>새벽의 푸른 정원, 안개 낀 미로, 한여름의 복숭아…</span> <span class="st-sub" data-words>마음속 풍경이 캔버스 위에서 천천히 빛을 얻습니다.</span></h2>
+  <div class="st-pin">
+    <div class="st-inner">
+      <span class="label">01 — 작업</span>
+      <div class="st-col">
+        <h2 id="st"><span class="st-key">“나”</span><span class="st-main" data-words>새벽의 푸른 정원, 안개 낀 미로, 한여름의 복숭아…</span> <span class="st-sub" data-words>마음에 스며든 순간들, 저마다의 색을 입고 피어나는 그림.</span></h2>
+        <div class="st-win"><div class="st-body"><div class="st-body-in">
+          <p class="st-lead">나는 나의 일상과 감정, 기억 속에서 그림의 주제를 발견한다.</p>
+          <p>새로운 작업을 시작할 때면 내가 좋아하는 것들은 무엇인지, 요즘은 어떤 일에 즐거움을 느끼고 어떤 마음으로 지내는지 가만히 돌아보곤 한다. 그렇게 나 자신을 들여다보다 보면 어느새 그리고 싶은 것이 생긴다.</p>
+          <p>좋아하는 계절의 햇살과 색감을 과일이나 꽃에 담기도 하고, 인상 깊게 읽은 책에서 새로운 그림을 떠올리기도 한다. 어린 시절의 기억을 그림책으로 풀어내거나 요즘 즐겁게 배우고 있는 발레를 그리는 것 역시 내 일상에서 자연스럽게 시작된 작업이다.</p>
+          <p>아크릴화와 오일파스텔을 이용한 회화 작업부터 그림책에 이르기까지, 소재와 표현 방식은 다양하지만 그 출발점에는 늘 나의 경험과 감정이 자리하고 있다.</p>
+          <p>하나의 소재를 정하고 나면 그 대상을 통해 어떤 감정과 분위기를 표현하고 싶은지 생각하며 그림을 그려 나간다. 그 과정에서 색감과 분위기, 형태가 내가 느끼는 감정과 잘 어우러지는지 살펴보고, 그림을 완성한 후에도 처음 담고자 했던 마음이 작품에 잘 남아 있는지 되돌아보곤 한다.</p>
+          <p>나에게 그림은 현재의 나를 들여다보고, 그 안에서 발견한 감정과 생각을 시각적인 언어로 옮기는 과정이다. 나는 그림을 통해 지금의 나를 기록하고, 그 기록들이 쌓여 나의 마음과 삶이 지닌 다양한 가능성을 발견해 나가기를 바란다.</p>
+        </div></div></div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="gallery" id="gallery" aria-labelledby="gt">
@@ -293,7 +341,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
       <p>작품을 누르면 크게 볼 수 있어요<br><span class="italic">scroll to walk</span></p>
     </div>
     <div class="track" id="track"></div>
-    <div class="gallery-foot label"><span id="count">정원 시리즈</span><span class="bar"><i id="barFill"></i></span><span>Gallery</span></div>
+    <div class="gallery-foot label"><span id="count">Garden</span><span class="bar"><i id="barFill"></i></span><span>Gallery</span></div>
   </div>
 </section>
 
@@ -354,7 +402,7 @@ dialog::backdrop{background:rgba(243,240,234,.96)}
   <span class="label sec-label">05</span>
   <h2 id="ct" class="sec-title reveal">Contact</h2>
   <div class="row reveal">
-    <a class="mail" href="mailto:heeju1028@naver.com">heeju1028@naver.com</a>
+    <a class="mail" href="mailto:heeju2810@gmail.com">heeju2810@gmail.com</a>
     <p style="color:var(--ink-2);margin:10px 0 0">전시, 협업 문의</p>
     <div class="pills">
       <a href="#gallery">작품 다시 보기 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M2 8l6-6M3 2h5v5"/></svg></a>
@@ -456,17 +504,22 @@ $("#heroOpen").addEventListener("click",()=>{const w=HERO[hi];$("#lbImg").src=w.
 
 const track=$("#track");
 let n=0;
+/* 같은 group 값이 이어지는 작품은 한 점처럼 붙여서 걸어요 */
+const groupWorks=ws=>{const out=[];ws.forEach(w=>{const last=out[out.length-1];if(w.group&&last&&last[0].group===w.group)last.push(w);else out.push([w])});return out};
+const groupTitle=g=>{if(g.length<2)return g[0].title;const a=g[0].title.match(/^(.*?)(\d+)\s*$/),b=g[g.length-1].title.match(/(\d+)\s*$/);return a&&b?a[1]+a[2]+"–"+b[1]:g.map(x=>x.title).join(" · ")};
 SERIES.forEach((se,si)=>{
+  const gs=groupWorks(se.works);
   const card=document.createElement("div");
   card.className="series-card";
-  card.innerHTML=`<span class="label">연작 ${si+1} / ${SERIES.length}</span><h3>${se.name}</h3><p>${se.works.map(w=>"「"+w.title+"」").join("<br>")}</p>`;
+  const list=gs.map((g,k)=>(g.length>1&&k>0?'<span class="sgap"></span>':"")+"「"+groupTitle(g)+"」").join("<br>").replace(/<br><span class="sgap"><\/span>/g,'<span class="sgap"></span>');
+  card.innerHTML=`<span class="label ser">Series ${String(si+1).padStart(2,"0")}</span><h3>${se.name}</h3><p>${list}</p>`;
   track.appendChild(card);
-  se.works.forEach(w=>{
-    const i=n++;
+  gs.forEach((g,k)=>{
+    const imgs=g.map(w=>{const i=n++;return `<button type="button" data-i="${i}" aria-label="${w.title} 크게 보기"><img src="${w.src}" alt="${w.alt}" loading="${i<2?"eager":"lazy"}"></button>`}).join("");
     const el=document.createElement("figure");
-    el.className="piece";el.style.margin="0";
-    el.innerHTML=`<button type="button" data-i="${i}" aria-label="${w.title} 크게 보기"><img src="${w.src}" alt="${w.alt}" loading="${i<2?"eager":"lazy"}"></button>
-    <figcaption class="plaque"><b>${w.title}</b>${(w.info||[]).map(t=>`<span>${t}</span>`).join("")}</figcaption>`;
+    el.className="piece"+(g.length>1&&k>0?" after-gap":"");el.style.margin="0";
+    el.innerHTML=(g.length>1?`<div class="trip">${imgs}</div>`:imgs)+`
+    <figcaption class="plaque"><b>${groupTitle(g)}</b>${(g[0].info||[]).map(t=>`<span>${t}</span>`).join("")}</figcaption>`;
     track.appendChild(el);
   });
 });
@@ -504,11 +557,12 @@ viewer.addEventListener("pointerup",e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40)
 show(0);
 
 /* CV: 항목을 채우면 그 칸이 페이지에 나타나요 */
-const CV = [["Education","education"],["Experience","experience"],["Exhibitions","exhibitions"],["Awards","awards"]].map(([h,k])=>({h,items:((C.cv||{})[k]||[]).map(it=>({...it}))}));
-/* 항목별 시간순, 진행 중(~)인 항목은 항목 맨 끝 */
-CV.forEach(b=>{b.items.forEach(it=>{if(/[–-]\s*$/.test(it.year))it.year=it.year.replace(/\s*[–-]\s*$/," ~")});
-  b.items.sort((x,y)=>{const ox=/~\s*$/.test(x.year),oy=/~\s*$/.test(y.year);if(ox!==oy)return ox?1:-1;return x.year.localeCompare(y.year)})});
-$("#cvBlocks").innerHTML=CV.filter(b=>b.items.length).map(b=>`<div class="cv-block"><h3>${b.h}</h3>${b.items.map(it=>`<div class="cv-row"><span>${it.year||""}</span>${it.text}</div>`).join("")}</div>`).join("");
+const CV = [["Exhibitions","exhibitions"],["Awards","awards"],["Education","education"],["Experience","experience"]].map(([h,k])=>({h,items:((C.cv||{})[k]||[]).map(it=>({...it}))}));
+/* 항목별 최신순, 진행 중(–)인 항목은 항목 맨 위 */
+CV.forEach(b=>{b.items.forEach(it=>{if(/[–-]\s*$/.test(it.year))it.year=it.year.replace(/\s*[–-]\s*$/," –")});
+  b.items.sort((x,y)=>{const ox=/[–-]\s*$/.test(x.year),oy=/[–-]\s*$/.test(y.year);if(ox!==oy)return ox?-1:1;return y.year.localeCompare(x.year)})});
+const cvText=t=>{const [a,...r]=String(t).split("\n");return `<div>${a}${r.length?`<small class="sub">${r.join(" ")}</small>`:""}</div>`};
+$("#cvBlocks").innerHTML=CV.filter(b=>b.items.length).map(b=>`<div class="cv-block"><h3>${b.h}</h3>${b.items.map(it=>`<div class="cv-row"><span>${it.year||""}</span>${cvText(it.text)}</div>`).join("")}</div>`).join("");
 /* 포트폴리오 목록: 사이트에 실린 작품에서 자동으로 만들어져요 */
 const PORT=[...SERIES.flatMap((se,si)=>se.works.map(w=>({...w,cat:"Painting · "+se.name}))),
   ...(BOOK_PAGES.length?[{src:BOOK_PAGES[0],title:"어디까지 왔나?",alt:"그림책 어디까지 왔나? 앞표지",cat:"Picture Book · "+(BOOK_PAGES.length-2)+"쪽"}]:[]),
@@ -550,7 +604,7 @@ function onScroll(){
   hdr.classList.toggle("scrolled",y>40);
   if(!reduce&&wide) $("#heroFrame").style.transform=`translateY(${Math.min(y,innerHeight)*.18}px)`;
   const st=$(".statement h2").getBoundingClientRect();
-  const p=Math.min(1,Math.max(0,(vh*.85-st.top)/(st.height+vh*.35)));
+  const p=Math.min(1,Math.max(0,(vh*.85-st.top)/(st.height*.4+vh*.2)));
   words.forEach((w,i)=>w.classList.toggle("on",reduce||i/words.length<p));
   if(wide){
     const g=gallery.getBoundingClientRect();
@@ -615,6 +669,57 @@ const adm=$("#adminBtn");const showAdm=()=>{adm.hidden=!(location.hash==="#admin
 if(location.hash==="#admin"){try{localStorage.setItem("nhj-admin","1")}catch(e){}}
 addEventListener("hashchange",()=>{if(location.hash==="#admin"){try{localStorage.setItem("nhj-admin","1")}catch(e){}}showAdm()});showAdm();
 $("#adminOff").addEventListener("click",e=>{e.preventDefault();try{localStorage.removeItem("nhj-admin")}catch(e){};adm.hidden=true});
+})();
+</script>
+<script>
+/* 복제 방지(가벼운 장치): 우클릭·길게 눌러 저장, 그림 끌어서 저장 막기. 이메일 주소만 예외 */
+addEventListener("contextmenu",e=>{if(!e.target.closest(".mail"))e.preventDefault()});
+addEventListener("dragstart",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
+</script>
+<script>
+/* 01 작업: 처음엔 짧은 문구가 스크롤에 맞춰 나오고, 한 번 더 내리면 문구가 왼쪽으로 스르륵 옮겨 앉고 그 옆에 긴 글이 펼쳐져요.
+   (좁은 화면에서는 문구 아래로 긴 글이 펼쳐져요) */
+(()=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const root=document.documentElement,sec=document.querySelector(".statement"),pin=document.querySelector(".st-pin"),inner=document.querySelector(".st-inner"),col=document.querySelector(".st-col"),h2=col.querySelector("h2"),win=document.querySelector(".st-win"),body=document.querySelector(".st-body"),bin=document.querySelector(".st-body-in");
+if(!sec||!win)return;
+root.classList.add("js-pin");
+const FADE="linear-gradient(to bottom,#000 calc(100% - 72px),transparent)",TOPFADE="linear-gradient(to bottom,transparent 0,#000 44px,#000 100%)";
+const ease=u=>u*u*(3-2*u),clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+let wide=false,H=0,S=1,A=0,T0=0,colTop=0,bodyTop=0,clone=null,clines=[],cw=[],lines=[],ow=[],cur=0,target=0,raf=0;
+const getSc=()=>Math.max(0,-sec.getBoundingClientRect().top);
+const measure=()=>{if(clone){clone.remove();clone=null}clines=[];cw=[];lines=[];ow=[];
+  [h2,win,body,inner].forEach(e=>e.removeAttribute("style"));
+  wide=innerWidth>820;root.classList.toggle("wide",wide);
+  if(wide){const colW=col.getBoundingClientRect().width,gap=Math.min(64,Math.max(32,innerWidth*.04)),Wl=(colW-gap)*5/11;
+    clone=h2.cloneNode(true);clone.removeAttribute("id");clone.classList.add("st-h2c");clone.setAttribute("aria-hidden","true");
+    clone.style.cssText="position:absolute;top:0;left:0;margin:0;opacity:0;pointer-events:none;width:"+Wl+"px";col.appendChild(clone);
+    clines=[...clone.querySelectorAll(".st-main,.st-sub")];cw=[...clone.querySelectorAll(".w")];lines=[...h2.querySelectorAll(".st-main,.st-sub")];ow=[...h2.querySelectorAll(".w")];
+    win.style.left=(Wl+gap)+"px";win.style.width=(colW-Wl-gap)+"px";
+    H=bin.offsetHeight;colTop=col.getBoundingClientRect().top-pin.getBoundingClientRect().top;
+    A=innerHeight*.5;T0=A*.55;S=T0+H}
+  else{H=bin.offsetHeight;bodyTop=body.getBoundingClientRect().top-inner.getBoundingClientRect().top;S=H*1.4}
+  sec.style.setProperty("--S",S+"px");cur=target=getSc();render(cur)};
+const render=sc=>{const vh=innerHeight;
+  if(wide){
+    const u=ease(clamp(sc/A,0,1));
+    const oo=1-clamp((u-.15)/.55,0,1),no=clamp((u-.3)/.55,0,1);
+    lines.forEach(e=>e.style.opacity=oo);ow.forEach(w=>w.style.transform="translateX("+(-26*u)+"px)");
+    if(clone){clines.forEach(e=>e.style.opacity=no);cw.forEach(w=>w.style.transform="translateX("+(26*(1-u))+"px)");clone.style.opacity=1}
+    const Hw=vh*.92-colTop;win.style.height=Hw+"px";
+    const t=clamp((sc-T0)/H,0,1),R=t*H;body.style.height=R+"px";
+    const shift=Math.max(0,R-(Hw-70));body.style.transform="translateY("+(-shift)+"px)";
+    const m=(t>0&&t<1)?FADE:"none";body.style.webkitMaskImage=m;body.style.maskImage=m;
+    const w=shift>0?TOPFADE:"none";win.style.webkitMaskImage=w;win.style.maskImage=w;
+  }else{
+    const t=clamp(sc/(H*1.4),0,1);body.style.height=(t*H)+"px";
+    const m=(t>0&&t<1)?FADE:"none";body.style.webkitMaskImage=m;body.style.maskImage=m;
+    inner.style.transform="translateY("+(-Math.max(0,bodyTop+t*H-vh*.78))+"px)";
+  }};
+/* 휠을 한 칸씩 굴려도 뚝뚝 끊기지 않게, 화면 값을 부드럽게 따라가요 */
+const loop=()=>{raf=0;const d=target-cur;if(Math.abs(d)<.4){cur=target}else{cur+=d*.14;raf=requestAnimationFrame(loop)}render(cur)};
+const on=()=>{target=getSc();if(!raf)raf=requestAnimationFrame(loop)};
+addEventListener("scroll",on,{passive:true});addEventListener("resize",measure);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);addEventListener("load",measure);setTimeout(measure,900);measure();
 })();
 </script>
 </body>
