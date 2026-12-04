@@ -125,6 +125,7 @@ a{color:inherit}
 .series-card p{margin:0;font-family:var(--kr-serif);color:var(--ink-2);font-size:15px;line-height:1.8}
 .series-card .ser{letter-spacing:.38em;text-transform:uppercase}
 .series-card p .sgap{display:block;height:.9em}
+.series-card p .tt{display:block;padding-left:1em;text-indent:-1em}.series-card p .nw{white-space:nowrap}
 .trip{display:flex;gap:clamp(8px,1vw,16px);transition:transform .9s var(--ease)}
 .trip:hover{transform:translateY(-6px)}
 .trip img{display:block}
@@ -511,7 +512,8 @@ SERIES.forEach((se,si)=>{
   const gs=groupWorks(se.works);
   const card=document.createElement("div");
   card.className="series-card";
-  const list=gs.map((g,k)=>(g.length>1&&k>0?'<span class="sgap"></span>':"")+"「"+groupTitle(g)+"」").join("<br>").replace(/<br><span class="sgap"><\/span>/g,'<span class="sgap"></span>');
+  const nwT=t=>t.replace(/ _ (.+)$/,' _ <span class="nw">$1</span>');
+  const list=gs.map((g,k)=>(g.length>1&&k>0?'<span class="sgap"></span>':"")+'<span class="tt">「'+nwT(groupTitle(g))+"」</span>").join("").replace(/<\/span><span class="sgap"><\/span>/g,'</span><span class="sgap"></span>');
   card.innerHTML=`<span class="label ser">Series ${String(si+1).padStart(2,"0")}</span><h3>${se.name}</h3><p>${list}</p>`;
   track.appendChild(card);
   gs.forEach((g,k)=>{
